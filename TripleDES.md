@@ -3,6 +3,8 @@
 ## Список участников
 
 Мерданов Худайназар
+![image](https://github.com/user-attachments/assets/0fbbadc3-4305-43a6-85a9-310e5b22ec5a)
+
 
 Мустафин Марат
 
